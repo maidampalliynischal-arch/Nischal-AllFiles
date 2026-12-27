@@ -1,0 +1,20 @@
+#include <stdio.h>
+int main(void)
+{
+ int x = 4, y = 1;
+  while (x>=1)
+   {
+     while (y < (4-x))
+           {
+              printf(" ");
+            
+           }
+      while (x > 0)
+          {
+            printf("*");
+          }
+  }
+   x--;
+   printf("\n");
+ }
+       

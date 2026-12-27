@@ -1,0 +1,21 @@
+Section A-Analyze the code:
+
+1 ans) to compare the product to the once in the store we need two variables. In general read variable compares each element to the product if it is not present the write variable adds it to the store i.e., a.
+
+2 ans)
+iteration 1: read : 0  write : 0
+iteration 2: read : 1  write : 0
+iteration 3: read : 2  write : 0
+iteration 4: read : 3  write : 1
+iteration 5: read : 4  write : 1
+iteration 6: read : 5  write : 2
+iteration 7: read : 6  write : 3
+
+3 ans) final inventory = {2, 1, 4, 2}
+       n = 4
+4 ans) t
+
+5 ans) yes relative order preserves since the write variable adds the values accordingly to the increasing values.
+
+
+Section B-
